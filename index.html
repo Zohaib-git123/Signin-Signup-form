@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Signup Form -->
+    <div id="signupForm">
+        <h2>Create Account</h2>
+
+        <input type="text" id="signupName" placeholder="Full Name">
+
+        <input type="email" id="signupEmail" placeholder="Email">
+
+        <input type="password" id="signupPassword" placeholder="Password">
+
+        <button onclick="signup()">Sign Up</button>
+
+        <div class="link">
+            Already have an account?
+            <a onclick="showLogin()">Login</a>
+        </div>
+
+        <p id="signupMsg"></p>
+    </div>
+
+    <!-- Login Form -->
+    <div id="loginForm" class="hidden">
+
+        <h2>Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <div class="link">
+            Don't have an account?
+            <a onclick="showSignup()">Sign Up</a>
+        </div>
+
+        <p id="loginMsg"></p>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="hidden dashboard">
+
+        <h2>Welcome</h2>
+
+        <h3 id="userName"></h3>
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
